@@ -34,3 +34,17 @@ Want to benchmark your LLMs efficiently? In this video, I'll walk you through se
         <img src="./assets/thumbnail.png" height="85%" width="85%%"/>
     </a>
 </div>
+
+## Citation
+
+If you use this implementation in your research, please cite it as follows:
+
+```bibtex
+@misc{kurt2025lmeval,
+  title        = {How to Benchmark LLMs Using LM Evaluation Harness - Multi-GPU, Apple MPS Support},
+  author       = {Kurt, Uygar},
+  year         = {2025},
+  publisher    = {GitHub},
+  howpublished = {\url{https://github.com/uygarkurt/lm-evaluation-harness-guide}}
+}
+```
